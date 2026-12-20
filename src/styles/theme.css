@@ -93,6 +93,9 @@
     --page-max:    1240px;
     --page-gutter: 28px;
     --section-pad: 88px;
+    /* 14px padding x2 + the 46px control row + the 2px rule. Hard-coded so a
+       section can size itself against the sticky bar without measuring it. */
+    --nav-h:       76px;
 }
 
 /* The 28px gutter is a desktop figure; on small phones it costs 56px of a
@@ -100,12 +103,15 @@
 @media (max-width: 879px) {
     :root {
         --page-gutter: 20px;
+        /* The controls drop to 42px at this breakpoint. */
+        --nav-h:       72px;
     }
 }
 
 @media (max-width: 400px) {
     :root {
         --page-gutter: 16px;
+        --nav-h:       68px;
     }
 }
 
